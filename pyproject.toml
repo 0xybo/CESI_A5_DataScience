@@ -1,0 +1,19 @@
+[project]
+name = "cesi-a5-datascience"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+authors = []
+requires-python = ">=3.14.10"
+dependencies = [
+    "imageio>=2.38.2",
+    "keras>=3.16.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pydot>=4.0.1",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+    "tensorboard>=2.22.0",
+    "tensorflow[and-cuda]>=2.22.0",
+]
