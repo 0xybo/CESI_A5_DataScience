@@ -1,4 +1,4 @@
-# Python Installation 
+# Python Installation
 
 Required Python version: `3.14.10`
 
@@ -25,9 +25,11 @@ uv add -r requirements.txt
 uv export --format requirements-txt > requirements.txt
 ```
 
-# Launching the project
+# Hot Reloading
 
-```bash
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-python src/main.py
+Add the following lines at the beginning of the notebook:
+
+```python
+%load_ext autoreload
+%autoreload 2
 ```
